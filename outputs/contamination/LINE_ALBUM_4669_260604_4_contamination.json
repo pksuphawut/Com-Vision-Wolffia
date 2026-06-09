@@ -1,0 +1,485 @@
+{
+  "image": "LINE_ALBUM_4669_260604_4.jpg",
+  "tank_px": 1084962,
+  "contam_px": 78003,
+  "contam_pct": 7.189,
+  "total_contamination_px": 78003,
+  "total_contamination_pct": 7.189,
+  "alert_threshold_pct": 5.0,
+  "alert": true,
+  "n_contam_blobs": 13,
+  "n_water_blobs": 0,
+  "contam_blobs": [
+    {
+      "blob_id": 1,
+      "area_px": 13606,
+      "pct_of_tank": 1.254,
+      "area_pct": 1.254,
+      "center": [
+        325.9,
+        322.8
+      ],
+      "bbox": [
+        211,
+        251,
+        624,
+        208
+      ],
+      "aspect_ratio": 3.0,
+      "solidity": 0.227
+    },
+    {
+      "blob_id": 2,
+      "area_px": 971,
+      "pct_of_tank": 0.089,
+      "area_pct": 0.089,
+      "center": [
+        1125.2,
+        266.0
+      ],
+      "bbox": [
+        1099,
+        251,
+        59,
+        30
+      ],
+      "aspect_ratio": 1.967,
+      "solidity": 0.695
+    },
+    {
+      "blob_id": 3,
+      "area_px": 191,
+      "pct_of_tank": 0.018,
+      "area_pct": 0.018,
+      "center": [
+        1193.4,
+        258.2
+      ],
+      "bbox": [
+        1186,
+        251,
+        18,
+        19
+      ],
+      "aspect_ratio": 1.056,
+      "solidity": 0.878
+    },
+    {
+      "blob_id": 4,
+      "area_px": 15197,
+      "pct_of_tank": 1.401,
+      "area_pct": 1.401,
+      "center": [
+        1370.9,
+        369.2
+      ],
+      "bbox": [
+        1222,
+        251,
+        255,
+        246
+      ],
+      "aspect_ratio": 1.037,
+      "solidity": 0.529
+    },
+    {
+      "blob_id": 5,
+      "area_px": 824,
+      "pct_of_tank": 0.076,
+      "area_pct": 0.076,
+      "center": [
+        1442.5,
+        260.2
+      ],
+      "bbox": [
+        1420,
+        251,
+        46,
+        23
+      ],
+      "aspect_ratio": 2.0,
+      "solidity": 1.048
+    },
+    {
+      "blob_id": 6,
+      "area_px": 219,
+      "pct_of_tank": 0.02,
+      "area_pct": 0.02,
+      "center": [
+        1466.7,
+        494.3
+      ],
+      "bbox": [
+        1456,
+        483,
+        21,
+        26
+      ],
+      "aspect_ratio": 1.238,
+      "solidity": 0.772
+    },
+    {
+      "blob_id": 7,
+      "area_px": 37447,
+      "pct_of_tank": 3.451,
+      "area_pct": 3.451,
+      "center": [
+        441.8,
+        603.3
+      ],
+      "bbox": [
+        211,
+        503,
+        421,
+        253
+      ],
+      "aspect_ratio": 1.664,
+      "solidity": 0.462
+    },
+    {
+      "blob_id": 8,
+      "area_px": 173,
+      "pct_of_tank": 0.016,
+      "area_pct": 0.016,
+      "center": [
+        586.0,
+        644.6
+      ],
+      "bbox": [
+        582,
+        629,
+        8,
+        32
+      ],
+      "aspect_ratio": 4.0,
+      "solidity": 1.009
+    },
+    {
+      "blob_id": 9,
+      "area_px": 360,
+      "pct_of_tank": 0.033,
+      "area_pct": 0.033,
+      "center": [
+        537.0,
+        716.1
+      ],
+      "bbox": [
+        516,
+        694,
+        46,
+        41
+      ],
+      "aspect_ratio": 1.122,
+      "solidity": 0.764
+    },
+    {
+      "blob_id": 10,
+      "area_px": 8116,
+      "pct_of_tank": 0.748,
+      "area_pct": 0.748,
+      "center": [
+        396.2,
+        1097.1
+      ],
+      "bbox": [
+        211,
+        1080,
+        427,
+        28
+      ],
+      "aspect_ratio": 15.25,
+      "solidity": 0.857
+    },
+    {
+      "blob_id": 11,
+      "area_px": 525,
+      "pct_of_tank": 0.048,
+      "area_pct": 0.048,
+      "center": [
+        688.6,
+        1102.8
+      ],
+      "bbox": [
+        646,
+        1089,
+        86,
+        19
+      ],
+      "aspect_ratio": 4.526,
+      "solidity": 0.591
+    },
+    {
+      "blob_id": 12,
+      "area_px": 220,
+      "pct_of_tank": 0.02,
+      "area_pct": 0.02,
+      "center": [
+        779.2,
+        1100.5
+      ],
+      "bbox": [
+        768,
+        1095,
+        29,
+        13
+      ],
+      "aspect_ratio": 2.231,
+      "solidity": 0.868
+    },
+    {
+      "blob_id": 13,
+      "area_px": 154,
+      "pct_of_tank": 0.014,
+      "area_pct": 0.014,
+      "center": [
+        884.1,
+        1103.4
+      ],
+      "bbox": [
+        871,
+        1099,
+        27,
+        9
+      ],
+      "aspect_ratio": 3.0,
+      "solidity": 1.041
+    }
+  ],
+  "blobs": [
+    {
+      "blob_id": 1,
+      "area_px": 13606,
+      "pct_of_tank": 1.254,
+      "area_pct": 1.254,
+      "center": [
+        325.9,
+        322.8
+      ],
+      "bbox": [
+        211,
+        251,
+        624,
+        208
+      ],
+      "aspect_ratio": 3.0,
+      "solidity": 0.227
+    },
+    {
+      "blob_id": 2,
+      "area_px": 971,
+      "pct_of_tank": 0.089,
+      "area_pct": 0.089,
+      "center": [
+        1125.2,
+        266.0
+      ],
+      "bbox": [
+        1099,
+        251,
+        59,
+        30
+      ],
+      "aspect_ratio": 1.967,
+      "solidity": 0.695
+    },
+    {
+      "blob_id": 3,
+      "area_px": 191,
+      "pct_of_tank": 0.018,
+      "area_pct": 0.018,
+      "center": [
+        1193.4,
+        258.2
+      ],
+      "bbox": [
+        1186,
+        251,
+        18,
+        19
+      ],
+      "aspect_ratio": 1.056,
+      "solidity": 0.878
+    },
+    {
+      "blob_id": 4,
+      "area_px": 15197,
+      "pct_of_tank": 1.401,
+      "area_pct": 1.401,
+      "center": [
+        1370.9,
+        369.2
+      ],
+      "bbox": [
+        1222,
+        251,
+        255,
+        246
+      ],
+      "aspect_ratio": 1.037,
+      "solidity": 0.529
+    },
+    {
+      "blob_id": 5,
+      "area_px": 824,
+      "pct_of_tank": 0.076,
+      "area_pct": 0.076,
+      "center": [
+        1442.5,
+        260.2
+      ],
+      "bbox": [
+        1420,
+        251,
+        46,
+        23
+      ],
+      "aspect_ratio": 2.0,
+      "solidity": 1.048
+    },
+    {
+      "blob_id": 6,
+      "area_px": 219,
+      "pct_of_tank": 0.02,
+      "area_pct": 0.02,
+      "center": [
+        1466.7,
+        494.3
+      ],
+      "bbox": [
+        1456,
+        483,
+        21,
+        26
+      ],
+      "aspect_ratio": 1.238,
+      "solidity": 0.772
+    },
+    {
+      "blob_id": 7,
+      "area_px": 37447,
+      "pct_of_tank": 3.451,
+      "area_pct": 3.451,
+      "center": [
+        441.8,
+        603.3
+      ],
+      "bbox": [
+        211,
+        503,
+        421,
+        253
+      ],
+      "aspect_ratio": 1.664,
+      "solidity": 0.462
+    },
+    {
+      "blob_id": 8,
+      "area_px": 173,
+      "pct_of_tank": 0.016,
+      "area_pct": 0.016,
+      "center": [
+        586.0,
+        644.6
+      ],
+      "bbox": [
+        582,
+        629,
+        8,
+        32
+      ],
+      "aspect_ratio": 4.0,
+      "solidity": 1.009
+    },
+    {
+      "blob_id": 9,
+      "area_px": 360,
+      "pct_of_tank": 0.033,
+      "area_pct": 0.033,
+      "center": [
+        537.0,
+        716.1
+      ],
+      "bbox": [
+        516,
+        694,
+        46,
+        41
+      ],
+      "aspect_ratio": 1.122,
+      "solidity": 0.764
+    },
+    {
+      "blob_id": 10,
+      "area_px": 8116,
+      "pct_of_tank": 0.748,
+      "area_pct": 0.748,
+      "center": [
+        396.2,
+        1097.1
+      ],
+      "bbox": [
+        211,
+        1080,
+        427,
+        28
+      ],
+      "aspect_ratio": 15.25,
+      "solidity": 0.857
+    },
+    {
+      "blob_id": 11,
+      "area_px": 525,
+      "pct_of_tank": 0.048,
+      "area_pct": 0.048,
+      "center": [
+        688.6,
+        1102.8
+      ],
+      "bbox": [
+        646,
+        1089,
+        86,
+        19
+      ],
+      "aspect_ratio": 4.526,
+      "solidity": 0.591
+    },
+    {
+      "blob_id": 12,
+      "area_px": 220,
+      "pct_of_tank": 0.02,
+      "area_pct": 0.02,
+      "center": [
+        779.2,
+        1100.5
+      ],
+      "bbox": [
+        768,
+        1095,
+        29,
+        13
+      ],
+      "aspect_ratio": 2.231,
+      "solidity": 0.868
+    },
+    {
+      "blob_id": 13,
+      "area_px": 154,
+      "pct_of_tank": 0.014,
+      "area_pct": 0.014,
+      "center": [
+        884.1,
+        1103.4
+      ],
+      "bbox": [
+        871,
+        1099,
+        27,
+        9
+      ],
+      "aspect_ratio": 3.0,
+      "solidity": 1.041
+    }
+  ],
+  "output": "outputs\\contamination\\LINE_ALBUM_4669_260604_4_contamination.jpg"
+}

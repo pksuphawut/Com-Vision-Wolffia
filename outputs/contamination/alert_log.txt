@@ -1,0 +1,6 @@
+Contamination Detection Alert Log
+Generated : 2026-06-09 13:01:46
+Threshold : 5.0%
+============================================================
+
+ไม่พบ contamination เกิน threshold ในทุกภาพ

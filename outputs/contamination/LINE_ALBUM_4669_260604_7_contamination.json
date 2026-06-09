@@ -1,0 +1,521 @@
+{
+  "image": "LINE_ALBUM_4669_260604_7.jpg",
+  "tank_px": 1084962,
+  "contam_px": 117648,
+  "contam_pct": 10.844,
+  "total_contamination_px": 117648,
+  "total_contamination_pct": 10.844,
+  "alert_threshold_pct": 5.0,
+  "alert": true,
+  "n_contam_blobs": 14,
+  "n_water_blobs": 0,
+  "contam_blobs": [
+    {
+      "blob_id": 1,
+      "area_px": 14080,
+      "pct_of_tank": 1.298,
+      "area_pct": 1.298,
+      "center": [
+        400.6,
+        329.6
+      ],
+      "bbox": [
+        212,
+        251,
+        434,
+        241
+      ],
+      "aspect_ratio": 1.801,
+      "solidity": 0.392
+    },
+    {
+      "blob_id": 2,
+      "area_px": 679,
+      "pct_of_tank": 0.063,
+      "area_pct": 0.063,
+      "center": [
+        706.3,
+        255.4
+      ],
+      "bbox": [
+        670,
+        251,
+        89,
+        14
+      ],
+      "aspect_ratio": 6.357,
+      "solidity": 0.807
+    },
+    {
+      "blob_id": 3,
+      "area_px": 13705,
+      "pct_of_tank": 1.263,
+      "area_pct": 1.263,
+      "center": [
+        1341.4,
+        446.7
+      ],
+      "bbox": [
+        1179,
+        251,
+        299,
+        376
+      ],
+      "aspect_ratio": 1.258,
+      "solidity": 0.536
+    },
+    {
+      "blob_id": 4,
+      "area_px": 36929,
+      "pct_of_tank": 3.404,
+      "area_pct": 3.404,
+      "center": [
+        793.7,
+        604.6
+      ],
+      "bbox": [
+        464,
+        528,
+        632,
+        143
+      ],
+      "aspect_ratio": 4.42,
+      "solidity": 0.571
+    },
+    {
+      "blob_id": 5,
+      "area_px": 1145,
+      "pct_of_tank": 0.106,
+      "area_pct": 0.106,
+      "center": [
+        1397.3,
+        606.2
+      ],
+      "bbox": [
+        1350,
+        538,
+        95,
+        137
+      ],
+      "aspect_ratio": 1.442,
+      "solidity": 0.632
+    },
+    {
+      "blob_id": 6,
+      "area_px": 553,
+      "pct_of_tank": 0.051,
+      "area_pct": 0.051,
+      "center": [
+        703.7,
+        554.0
+      ],
+      "bbox": [
+        685,
+        541,
+        37,
+        24
+      ],
+      "aspect_ratio": 1.542,
+      "solidity": 0.843
+    },
+    {
+      "blob_id": 7,
+      "area_px": 1235,
+      "pct_of_tank": 0.114,
+      "area_pct": 0.114,
+      "center": [
+        916.3,
+        564.7
+      ],
+      "bbox": [
+        876,
+        542,
+        80,
+        41
+      ],
+      "aspect_ratio": 1.951,
+      "solidity": 0.707
+    },
+    {
+      "blob_id": 8,
+      "area_px": 261,
+      "pct_of_tank": 0.024,
+      "area_pct": 0.024,
+      "center": [
+        1447.1,
+        637.1
+      ],
+      "bbox": [
+        1434,
+        628,
+        28,
+        18
+      ],
+      "aspect_ratio": 1.556,
+      "solidity": 0.998
+    },
+    {
+      "blob_id": 9,
+      "area_px": 475,
+      "pct_of_tank": 0.044,
+      "area_pct": 0.044,
+      "center": [
+        882.3,
+        670.7
+      ],
+      "bbox": [
+        867,
+        655,
+        33,
+        28
+      ],
+      "aspect_ratio": 1.179,
+      "solidity": 0.87
+    },
+    {
+      "blob_id": 10,
+      "area_px": 336,
+      "pct_of_tank": 0.031,
+      "area_pct": 0.031,
+      "center": [
+        812.6,
+        668.0
+      ],
+      "bbox": [
+        801,
+        659,
+        27,
+        20
+      ],
+      "aspect_ratio": 1.35,
+      "solidity": 0.991
+    },
+    {
+      "blob_id": 11,
+      "area_px": 157,
+      "pct_of_tank": 0.014,
+      "area_pct": 0.014,
+      "center": [
+        844.1,
+        679.2
+      ],
+      "bbox": [
+        832,
+        672,
+        25,
+        13
+      ],
+      "aspect_ratio": 1.923,
+      "solidity": 0.822
+    },
+    {
+      "blob_id": 12,
+      "area_px": 9523,
+      "pct_of_tank": 0.878,
+      "area_pct": 0.878,
+      "center": [
+        593.6,
+        771.7
+      ],
+      "bbox": [
+        436,
+        730,
+        313,
+        76
+      ],
+      "aspect_ratio": 4.118,
+      "solidity": 0.574
+    },
+    {
+      "blob_id": 13,
+      "area_px": 4591,
+      "pct_of_tank": 0.423,
+      "area_pct": 0.423,
+      "center": [
+        820.6,
+        802.0
+      ],
+      "bbox": [
+        751,
+        767,
+        143,
+        72
+      ],
+      "aspect_ratio": 1.986,
+      "solidity": 0.668
+    },
+    {
+      "blob_id": 14,
+      "area_px": 33979,
+      "pct_of_tank": 3.132,
+      "area_pct": 3.132,
+      "center": [
+        921.5,
+        1012.0
+      ],
+      "bbox": [
+        212,
+        910,
+        1266,
+        198
+      ],
+      "aspect_ratio": 6.394,
+      "solidity": 0.521
+    }
+  ],
+  "blobs": [
+    {
+      "blob_id": 1,
+      "area_px": 14080,
+      "pct_of_tank": 1.298,
+      "area_pct": 1.298,
+      "center": [
+        400.6,
+        329.6
+      ],
+      "bbox": [
+        212,
+        251,
+        434,
+        241
+      ],
+      "aspect_ratio": 1.801,
+      "solidity": 0.392
+    },
+    {
+      "blob_id": 2,
+      "area_px": 679,
+      "pct_of_tank": 0.063,
+      "area_pct": 0.063,
+      "center": [
+        706.3,
+        255.4
+      ],
+      "bbox": [
+        670,
+        251,
+        89,
+        14
+      ],
+      "aspect_ratio": 6.357,
+      "solidity": 0.807
+    },
+    {
+      "blob_id": 3,
+      "area_px": 13705,
+      "pct_of_tank": 1.263,
+      "area_pct": 1.263,
+      "center": [
+        1341.4,
+        446.7
+      ],
+      "bbox": [
+        1179,
+        251,
+        299,
+        376
+      ],
+      "aspect_ratio": 1.258,
+      "solidity": 0.536
+    },
+    {
+      "blob_id": 4,
+      "area_px": 36929,
+      "pct_of_tank": 3.404,
+      "area_pct": 3.404,
+      "center": [
+        793.7,
+        604.6
+      ],
+      "bbox": [
+        464,
+        528,
+        632,
+        143
+      ],
+      "aspect_ratio": 4.42,
+      "solidity": 0.571
+    },
+    {
+      "blob_id": 5,
+      "area_px": 1145,
+      "pct_of_tank": 0.106,
+      "area_pct": 0.106,
+      "center": [
+        1397.3,
+        606.2
+      ],
+      "bbox": [
+        1350,
+        538,
+        95,
+        137
+      ],
+      "aspect_ratio": 1.442,
+      "solidity": 0.632
+    },
+    {
+      "blob_id": 6,
+      "area_px": 553,
+      "pct_of_tank": 0.051,
+      "area_pct": 0.051,
+      "center": [
+        703.7,
+        554.0
+      ],
+      "bbox": [
+        685,
+        541,
+        37,
+        24
+      ],
+      "aspect_ratio": 1.542,
+      "solidity": 0.843
+    },
+    {
+      "blob_id": 7,
+      "area_px": 1235,
+      "pct_of_tank": 0.114,
+      "area_pct": 0.114,
+      "center": [
+        916.3,
+        564.7
+      ],
+      "bbox": [
+        876,
+        542,
+        80,
+        41
+      ],
+      "aspect_ratio": 1.951,
+      "solidity": 0.707
+    },
+    {
+      "blob_id": 8,
+      "area_px": 261,
+      "pct_of_tank": 0.024,
+      "area_pct": 0.024,
+      "center": [
+        1447.1,
+        637.1
+      ],
+      "bbox": [
+        1434,
+        628,
+        28,
+        18
+      ],
+      "aspect_ratio": 1.556,
+      "solidity": 0.998
+    },
+    {
+      "blob_id": 9,
+      "area_px": 475,
+      "pct_of_tank": 0.044,
+      "area_pct": 0.044,
+      "center": [
+        882.3,
+        670.7
+      ],
+      "bbox": [
+        867,
+        655,
+        33,
+        28
+      ],
+      "aspect_ratio": 1.179,
+      "solidity": 0.87
+    },
+    {
+      "blob_id": 10,
+      "area_px": 336,
+      "pct_of_tank": 0.031,
+      "area_pct": 0.031,
+      "center": [
+        812.6,
+        668.0
+      ],
+      "bbox": [
+        801,
+        659,
+        27,
+        20
+      ],
+      "aspect_ratio": 1.35,
+      "solidity": 0.991
+    },
+    {
+      "blob_id": 11,
+      "area_px": 157,
+      "pct_of_tank": 0.014,
+      "area_pct": 0.014,
+      "center": [
+        844.1,
+        679.2
+      ],
+      "bbox": [
+        832,
+        672,
+        25,
+        13
+      ],
+      "aspect_ratio": 1.923,
+      "solidity": 0.822
+    },
+    {
+      "blob_id": 12,
+      "area_px": 9523,
+      "pct_of_tank": 0.878,
+      "area_pct": 0.878,
+      "center": [
+        593.6,
+        771.7
+      ],
+      "bbox": [
+        436,
+        730,
+        313,
+        76
+      ],
+      "aspect_ratio": 4.118,
+      "solidity": 0.574
+    },
+    {
+      "blob_id": 13,
+      "area_px": 4591,
+      "pct_of_tank": 0.423,
+      "area_pct": 0.423,
+      "center": [
+        820.6,
+        802.0
+      ],
+      "bbox": [
+        751,
+        767,
+        143,
+        72
+      ],
+      "aspect_ratio": 1.986,
+      "solidity": 0.668
+    },
+    {
+      "blob_id": 14,
+      "area_px": 33979,
+      "pct_of_tank": 3.132,
+      "area_pct": 3.132,
+      "center": [
+        921.5,
+        1012.0
+      ],
+      "bbox": [
+        212,
+        910,
+        1266,
+        198
+      ],
+      "aspect_ratio": 6.394,
+      "solidity": 0.521
+    }
+  ],
+  "output": "outputs\\contamination\\LINE_ALBUM_4669_260604_7_contamination.jpg"
+}

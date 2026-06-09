@@ -1,0 +1,135 @@
+[
+  {
+    "image": "LINE_ALBUM_4669_260604_1.jpg",
+    "original_size": [
+      1477,
+      1108
+    ],
+    "crop_bbox": [
+      211,
+      251,
+      1266,
+      857
+    ],
+    "processed_size": [
+      1266,
+      857
+    ],
+    "white_balance": true,
+    "output": "data\\processed\\LINE_ALBUM_4669_260604_1_processed.jpg"
+  },
+  {
+    "image": "LINE_ALBUM_4669_260604_2.jpg",
+    "original_size": [
+      1477,
+      1108
+    ],
+    "crop_bbox": [
+      211,
+      251,
+      1266,
+      857
+    ],
+    "processed_size": [
+      1266,
+      857
+    ],
+    "white_balance": true,
+    "output": "data\\processed\\LINE_ALBUM_4669_260604_2_processed.jpg"
+  },
+  {
+    "image": "LINE_ALBUM_4669_260604_3.jpg",
+    "original_size": [
+      1477,
+      1108
+    ],
+    "crop_bbox": [
+      211,
+      251,
+      1266,
+      857
+    ],
+    "processed_size": [
+      1266,
+      857
+    ],
+    "white_balance": true,
+    "output": "data\\processed\\LINE_ALBUM_4669_260604_3_processed.jpg"
+  },
+  {
+    "image": "LINE_ALBUM_4669_260604_4.jpg",
+    "original_size": [
+      1477,
+      1108
+    ],
+    "crop_bbox": [
+      211,
+      251,
+      1266,
+      857
+    ],
+    "processed_size": [
+      1266,
+      857
+    ],
+    "white_balance": true,
+    "output": "data\\processed\\LINE_ALBUM_4669_260604_4_processed.jpg"
+  },
+  {
+    "image": "LINE_ALBUM_4669_260604_5.jpg",
+    "original_size": [
+      1478,
+      1108
+    ],
+    "crop_bbox": [
+      212,
+      251,
+      1266,
+      857
+    ],
+    "processed_size": [
+      1266,
+      857
+    ],
+    "white_balance": true,
+    "output": "data\\processed\\LINE_ALBUM_4669_260604_5_processed.jpg"
+  },
+  {
+    "image": "LINE_ALBUM_4669_260604_6.jpg",
+    "original_size": [
+      1478,
+      1108
+    ],
+    "crop_bbox": [
+      212,
+      251,
+      1266,
+      857
+    ],
+    "processed_size": [
+      1266,
+      857
+    ],
+    "white_balance": true,
+    "output": "data\\processed\\LINE_ALBUM_4669_260604_6_processed.jpg"
+  },
+  {
+    "image": "LINE_ALBUM_4669_260604_7.jpg",
+    "original_size": [
+      1478,
+      1108
+    ],
+    "crop_bbox": [
+      212,
+      251,
+      1266,
+      857
+    ],
+    "processed_size": [
+      1266,
+      857
+    ],
+    "white_balance": true,
+    "output": "data\\processed\\LINE_ALBUM_4669_260604_7_processed.jpg"
+  }
+]

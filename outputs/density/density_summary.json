@@ -1,0 +1,93 @@
+[
+  {
+    "image": "LINE_ALBUM_4669_260604_1.jpg",
+    "grid_size": [
+      20,
+      20
+    ],
+    "total_cells": 400,
+    "n_dense": 260,
+    "n_moderate": 12,
+    "n_sparse": 128,
+    "overlay_path": "outputs\\density\\LINE_ALBUM_4669_260604_1_density_overlay.jpg",
+    "heatmap_path": "outputs\\density\\LINE_ALBUM_4669_260604_1_heatmap.jpg"
+  },
+  {
+    "image": "LINE_ALBUM_4669_260604_2.jpg",
+    "grid_size": [
+      20,
+      20
+    ],
+    "total_cells": 400,
+    "n_dense": 288,
+    "n_moderate": 7,
+    "n_sparse": 105,
+    "overlay_path": "outputs\\density\\LINE_ALBUM_4669_260604_2_density_overlay.jpg",
+    "heatmap_path": "outputs\\density\\LINE_ALBUM_4669_260604_2_heatmap.jpg"
+  },
+  {
+    "image": "LINE_ALBUM_4669_260604_3.jpg",
+    "grid_size": [
+      20,
+      20
+    ],
+    "total_cells": 400,
+    "n_dense": 312,
+    "n_moderate": 22,
+    "n_sparse": 66,
+    "overlay_path": "outputs\\density\\LINE_ALBUM_4669_260604_3_density_overlay.jpg",
+    "heatmap_path": "outputs\\density\\LINE_ALBUM_4669_260604_3_heatmap.jpg"
+  },
+  {
+    "image": "LINE_ALBUM_4669_260604_4.jpg",
+    "grid_size": [
+      20,
+      20
+    ],
+    "total_cells": 400,
+    "n_dense": 345,
+    "n_moderate": 17,
+    "n_sparse": 38,
+    "overlay_path": "outputs\\density\\LINE_ALBUM_4669_260604_4_density_overlay.jpg",
+    "heatmap_path": "outputs\\density\\LINE_ALBUM_4669_260604_4_heatmap.jpg"
+  },
+  {
+    "image": "LINE_ALBUM_4669_260604_5.jpg",
+    "grid_size": [
+      20,
+      20
+    ],
+    "total_cells": 400,
+    "n_dense": 341,
+    "n_moderate": 21,
+    "n_sparse": 38,
+    "overlay_path": "outputs\\density\\LINE_ALBUM_4669_260604_5_density_overlay.jpg",
+    "heatmap_path": "outputs\\density\\LINE_ALBUM_4669_260604_5_heatmap.jpg"
+  },
+  {
+    "image": "LINE_ALBUM_4669_260604_6.jpg",
+    "grid_size": [
+      20,
+      20
+    ],
+    "total_cells": 400,
+    "n_dense": 296,
+    "n_moderate": 23,
+    "n_sparse": 81,
+    "overlay_path": "outputs\\density\\LINE_ALBUM_4669_260604_6_density_overlay.jpg",
+    "heatmap_path": "outputs\\density\\LINE_ALBUM_4669_260604_6_heatmap.jpg"
+  },
+  {
+    "image": "LINE_ALBUM_4669_260604_7.jpg",
+    "grid_size": [
+      20,
+      20
+    ],
+    "total_cells": 400,
+    "n_dense": 276,
+    "n_moderate": 27,
+    "n_sparse": 97,
+    "overlay_path": "outputs\\density\\LINE_ALBUM_4669_260604_7_density_overlay.jpg",
+    "heatmap_path": "outputs\\density\\LINE_ALBUM_4669_260604_7_heatmap.jpg"
+  }
+]

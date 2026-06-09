@@ -1,0 +1,58 @@
+[
+  {
+    "image": "LINE_ALBUM_4669_260604_1.jpg",
+    "coverage_pct": 67.08,
+    "wolffia_px": 727793,
+    "tank_roi_px": 1084962,
+    "method": "shared_roi",
+    "output": "outputs\\coverage\\LINE_ALBUM_4669_260604_1_coverage.jpg"
+  },
+  {
+    "image": "LINE_ALBUM_4669_260604_2.jpg",
+    "coverage_pct": 71.6,
+    "wolffia_px": 776803,
+    "tank_roi_px": 1084962,
+    "method": "shared_roi",
+    "output": "outputs\\coverage\\LINE_ALBUM_4669_260604_2_coverage.jpg"
+  },
+  {
+    "image": "LINE_ALBUM_4669_260604_3.jpg",
+    "coverage_pct": 80.5,
+    "wolffia_px": 873404,
+    "tank_roi_px": 1084962,
+    "method": "shared_roi",
+    "output": "outputs\\coverage\\LINE_ALBUM_4669_260604_3_coverage.jpg"
+  },
+  {
+    "image": "LINE_ALBUM_4669_260604_4.jpg",
+    "coverage_pct": 88.09,
+    "wolffia_px": 955770,
+    "tank_roi_px": 1084962,
+    "method": "shared_roi",
+    "output": "outputs\\coverage\\LINE_ALBUM_4669_260604_4_coverage.jpg"
+  },
+  {
+    "image": "LINE_ALBUM_4669_260604_5.jpg",
+    "coverage_pct": 86.2,
+    "wolffia_px": 935242,
+    "tank_roi_px": 1084962,
+    "method": "shared_roi",
+    "output": "outputs\\coverage\\LINE_ALBUM_4669_260604_5_coverage.jpg"
+  },
+  {
+    "image": "LINE_ALBUM_4669_260604_6.jpg",
+    "coverage_pct": 76.7,
+    "wolffia_px": 832112,
+    "tank_roi_px": 1084962,
+    "method": "shared_roi",
+    "output": "outputs\\coverage\\LINE_ALBUM_4669_260604_6_coverage.jpg"
+  },
+  {
+    "image": "LINE_ALBUM_4669_260604_7.jpg",
+    "coverage_pct": 71.57,
+    "wolffia_px": 776552,
+    "tank_roi_px": 1084962,
+    "method": "shared_roi",
+    "output": "outputs\\coverage\\LINE_ALBUM_4669_260604_7_coverage.jpg"
+  }
+]

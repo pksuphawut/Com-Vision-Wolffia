@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(python3 --version 2>$null)",
+      "PowerShell(py --version 2>$null)",
+      "PowerShell(pip install -r \"d:\\\\Cluade_Project\\\\Com-Vision-Wolffia\\\\requirements.txt\")"
+    ]
+  }
+}
